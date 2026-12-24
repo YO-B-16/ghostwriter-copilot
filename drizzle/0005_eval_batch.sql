@@ -1,0 +1,1 @@
+ALTER TABLE "eval_cases" ADD COLUMN "batch" text DEFAULT '' NOT NULL;

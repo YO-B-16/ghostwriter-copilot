@@ -1,0 +1,1 @@
+ALTER TABLE "briefs" ADD COLUMN "profiles_used" jsonb DEFAULT '[]'::jsonb NOT NULL;

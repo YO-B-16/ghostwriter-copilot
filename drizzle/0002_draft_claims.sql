@@ -1,0 +1,1 @@
+ALTER TABLE "drafts" ADD COLUMN "claims" jsonb DEFAULT '[]'::jsonb NOT NULL;
